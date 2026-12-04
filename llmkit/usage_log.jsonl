@@ -1,0 +1,12 @@
+{"time": "2026-11-25T14:57:29", "model": "deepseek-flash", "scene": "great", "prompt_tokens": 34, "completion_tokens": 79, "total_tokens": 113, "cost": 0.0007, "secs": 1.456}
+{"time": "2026-11-25T16:40:56", "model": "deepseek-flash", "scene": "smoke", "prompt_tokens": 35, "completion_tokens": 23, "total_tokens": 58, "cost": 0.000254, "secs": 0.621}
+{"time": "2026-11-25T16:54:34", "model": "deepseek-flash", "scene": "bench", "prompt_tokens": 40, "completion_tokens": 34, "total_tokens": 74, "cost": 0.000352, "secs": 0.745}
+{"time": "2026-11-25T16:54:34", "model": "deepseek-flash", "scene": "bench", "prompt_tokens": 40, "completion_tokens": 16, "total_tokens": 56, "cost": 0.000208, "secs": 0.776}
+{"time": "2026-11-25T16:54:34", "model": "deepseek-flash", "scene": "bench", "prompt_tokens": 40, "completion_tokens": 14, "total_tokens": 54, "cost": 0.000192, "secs": 0.776}
+{"time": "2026-11-25T16:54:34", "model": "deepseek-flash", "scene": "bench", "prompt_tokens": 40, "completion_tokens": 53, "total_tokens": 93, "cost": 0.000504, "secs": 0.798}
+{"time": "2026-11-25T16:54:34", "model": "deepseek-flash", "scene": "bench", "prompt_tokens": 40, "completion_tokens": 14, "total_tokens": 54, "cost": 0.000192, "secs": 0.809}
+{"time": "2026-11-25T16:54:34", "model": "deepseek-flash", "scene": "bench", "prompt_tokens": 40, "completion_tokens": 14, "total_tokens": 54, "cost": 0.000192, "secs": 0.814}
+{"time": "2026-11-25T16:54:34", "model": "deepseek-flash", "scene": "bench", "prompt_tokens": 40, "completion_tokens": 35, "total_tokens": 75, "cost": 0.00036, "secs": 1.068}
+{"time": "2026-11-25T16:54:35", "model": "deepseek-flash", "scene": "bench", "prompt_tokens": 40, "completion_tokens": 16, "total_tokens": 56, "cost": 0.000208, "secs": 1.234}
+{"time": "2026-11-25T16:54:35", "model": "deepseek-flash", "scene": "bench", "prompt_tokens": 40, "completion_tokens": 18, "total_tokens": 58, "cost": 0.000224, "secs": 1.239}
+{"time": "2026-11-25T16:54:35", "model": "deepseek-flash", "scene": "bench", "prompt_tokens": 40, "completion_tokens": 13, "total_tokens": 53, "cost": 0.000184, "secs": 1.466}

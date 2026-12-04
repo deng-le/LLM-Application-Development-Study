@@ -1,0 +1,32 @@
+{
+  "id": "ebdd5e47-ff9d-4180-9fbd-87b4c00fb2ba",
+  "object": "chat.completion",
+  "created": 1795480869,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我是一个由大语言模型驱动、乐于为你提供信息与帮助的 AI 助手。",
+        "reasoning_content": "我们需要回答中文一句话介绍自己。需要符合“用一句话介绍你自己”。作为AI助手。简洁一句话。可以：“我是一个由大语言模型驱动、乐于为你提供信息与帮助的AI助手。” 一句话。注意不要过度。最终只一句。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 34,
+    "completion_tokens": 71,
+    "total_tokens": 105,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 52
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 34
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
