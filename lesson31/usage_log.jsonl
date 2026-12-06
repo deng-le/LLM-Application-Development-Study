@@ -1,5 +1,0 @@
-{"time": "2026-11-26T08:35:47", "model": "deepseek-flash", "scene": "five_elements", "prompt_tokens": 215, "completion_tokens": 957, "total_tokens": 1172, "cost": 0.008086, "secs": 7.593}
-{"time": "2026-11-26T08:44:06", "model": "deepseek-flash", "scene": "five_elements", "prompt_tokens": 368, "completion_tokens": 1869, "total_tokens": 2237, "cost": 0.015688, "secs": 16.366}
-{"time": "2026-11-26T08:44:19", "model": "deepseek-flash", "scene": "five_elements", "prompt_tokens": 368, "completion_tokens": 1687, "total_tokens": 2055, "cost": 0.014002, "secs": 13.76}
-{"time": "2026-11-26T08:44:40", "model": "deepseek-flash", "scene": "five_elements", "prompt_tokens": 368, "completion_tokens": 2439, "total_tokens": 2807, "cost": 0.020018, "secs": 20.847}
-{"time": "2026-11-26T08:50:01", "model": "deepseek-flash", "scene": "five_elements", "prompt_tokens": 215, "completion_tokens": 1463, "total_tokens": 1678, "cost": 0.012134, "secs": 14.971}

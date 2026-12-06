@@ -34,8 +34,8 @@ def ask(label, prompt, preset="fast"):
 
 weak_prompt = "帮我把这些工作整理成周报: \n" + WEEK_NOTES
 
-r_weak = ask("弱约束版的整理周报", weak_prompt)
-print(json.dumps(r_weak.model_dump(), indent=2, ensure_ascii=False))
+# r_weak = ask("弱约束版的整理周报", weak_prompt)
+# print(json.dumps(r_weak.model_dump(), indent=2, ensure_ascii=False))
 
 
 REPORT_TEMPLATE = """输出必须严格套用下面的模板, 五个标题一字不改、顺序不变、不增不减段落:
@@ -80,18 +80,18 @@ def check_format(text):
     return problems
 
 
-# passes = 0
-# for i in range(1, 4):
-#     print(f"\n———— 模板示意版 第 {i}/3 次运行 ————")
-#     r = ask(f"模板示意版 · 第 {i} 次", strong_prompt, preset="extraction")
-#     issues = check_format(r.content)
-#     if issues:
-#         for p in issues:
-#             print("  ✗", p)
-#     else:
-#         passes += 1
-#         print("  ✓ 格式体检通过：五标题齐全，条数全部在上限内")
-#
-# print(f"\n{'=' * 56}")
-# print(f"【稳定性小结】格式体检 {passes}/3 通过 —— 模板示意")
-# print("=" * 56)
+passes = 0
+for i in range(1, 4):
+    print(f"\n———— 模板示意版 第 {i}/3 次运行 ————")
+    r = ask(f"模板示意版 · 第 {i} 次", strong_prompt, preset="extraction")
+    issues = check_format(r.content)
+    if issues:
+        for p in issues:
+            print("  ✗", p)
+    else:
+        passes += 1
+        print("  ✓ 格式体检通过：五标题齐全，条数全部在上限内")
+
+print(f"\n{'=' * 56}")
+print(f"【稳定性小结】格式体检 {passes}/3 通过 —— 模板示意")
+print("=" * 56)

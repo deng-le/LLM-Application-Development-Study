@@ -1,21 +1,22 @@
 """
 Prompt五要素： 角色、任务、背景、约束、格式
+生产环境 10行 服务日志示例
 """
 
 from llmkit import LLMClient
 
 client = LLMClient()
 
-LOG_TEXT = """2026-09-12 10:02:11 INFO  auth-server 用户登录成功 uid=8823 ip=10.2.3.14
-2026-09-12 10:02:14 WARN  auth-server 登录重试第 2 次 uid=8823 原因=验证码超时
-2026-09-12 10:05:38 INFO  api-gateway /v2/orders 响应 200 耗时 132ms
-2026-09-12 10:05:41 ERROR order-service 创建订单失败 uid=8823 原因=库存服务连接超时
-2026-09-12 10:05:41 WARN  order-service 订单 20260912000541 已进入补偿队列 重试 1/3
-2026-09-12 10:06:03 INFO  order-service 订单补偿成功 重试 2/3 耗时 21.9s
-2026-09-12 10:11:27 ERROR payment-svc 微信支付回调验签失败 订单=20260912000541
-2026-09-12 10:12:52 INFO  payment-svc 人工重发回调成功 订单=20260912000541
-2026-09-12 10:14:05 WARN  api-gateway /v2/orders 平均耗时升至 890ms 近 5 分钟
-2026-09-12 10:16:40 INFO  api-gateway /v2/orders 平均耗时回落至 150ms"""
+LOG_TEXT = """2026-08-12 10:02:11 INFO  auth-server 用户登录成功 uid=8823 ip=10.2.3.14
+2026-08-12 10:02:14 WARN  auth-server 登录重试第 2 次 uid=8823 原因=验证码超时
+2026-08-12 10:05:38 INFO  api-gateway /v2/orders 响应 200 耗时 132ms
+2026-08-12 10:05:41 ERROR order-service 创建订单失败 uid=8823 原因=库存服务连接超时
+2026-08-12 10:05:41 WARN  order-service 订单 20260912000541 已进入补偿队列 重试 1/3
+2026-08-12 10:06:03 INFO  order-service 订单补偿成功 重试 2/3 耗时 21.9s
+2026-08-12 10:11:27 ERROR payment-svc 微信支付回调验签失败 订单=20260912000541
+2026-08-12 10:12:52 INFO  payment-svc 人工重发回调成功 订单=20260912000541
+2026-08-12 10:14:05 WARN  api-gateway /v2/orders 平均耗时升至 890ms 近 5 分钟
+2026-08-12 10:16:40 INFO  api-gateway /v2/orders 平均耗时回落至 150ms"""
 
 print("生产环境 10行 服务日志:")
 print(LOG_TEXT)

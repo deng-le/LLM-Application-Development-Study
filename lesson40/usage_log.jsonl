@@ -1,8 +1,0 @@
-{"time": "2026-11-26T16:23:03", "model": "deepseek-flash", "scene": "system-blocks", "prompt_tokens": 282, "completion_tokens": 1834, "total_tokens": 2116, "cost": 0.015236, "secs": 9.296}
-{"time": "2026-11-26T16:23:09", "model": "deepseek-flash", "scene": "system-blocks", "prompt_tokens": 282, "completion_tokens": 1051, "total_tokens": 1333, "cost": 0.008742, "secs": 5.997}
-{"time": "2026-11-26T16:23:21", "model": "deepseek-flash", "scene": "system-blocks", "prompt_tokens": 298, "completion_tokens": 1449, "total_tokens": 1747, "cost": 0.011958, "secs": 12.585}
-{"time": "2026-11-26T16:23:30", "model": "deepseek-flash", "scene": "system-blocks", "prompt_tokens": 301, "completion_tokens": 1783, "total_tokens": 2084, "cost": 0.014636, "secs": 8.979}
-{"time": "2026-11-26T16:23:37", "model": "deepseek-flash", "scene": "system-blocks", "prompt_tokens": 308, "completion_tokens": 1263, "total_tokens": 1571, "cost": 0.01049, "secs": 7.032}
-{"time": "2026-11-26T16:23:47", "model": "deepseek-flash", "scene": "system-blocks", "prompt_tokens": 286, "completion_tokens": 1044, "total_tokens": 1330, "cost": 0.008694, "secs": 9.351}
-{"time": "2026-11-26T16:23:48", "model": "deepseek-flash", "scene": "system-blocks", "prompt_tokens": 264, "completion_tokens": 87, "total_tokens": 351, "cost": 0.001224, "secs": 0.795}
-{"time": "2026-11-26T16:23:53", "model": "deepseek-flash", "scene": "system-blocks", "prompt_tokens": 271, "completion_tokens": 788, "total_tokens": 1059, "cost": 0.006616, "secs": 5.173}

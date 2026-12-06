@@ -45,7 +45,15 @@ def build_prompt(instruction):
 
 
 def parse_labels(text):
-    """从'1. feat'样式的回复里抠出 20 个标签；抠不出的记 None（格式漂移）"""
+    """从'1. feat'样式的回复里抠出 20 个标签；抠不出的记 None（格式漂移）
+        preds = [
+    "feat", "fix", "docs", "refactor", "chore",   # 1~5
+    "fix", "feat", "docs", "refactor", "chore",   # 6~10
+    None, None,                                    # 11~12 ← 白名单外，抠不出来
+    "fix", "feat", "docs", "refactor", "chore",   # 13~17
+    "fix", "feat", "refactor"                      # 18~20
+]
+    """
     got = {}
     for line in text.splitlines():
         line = line.strip().rstrip(".").rstrip(")")

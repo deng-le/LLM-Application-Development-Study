@@ -3,19 +3,21 @@
 import json                     # 费用流水一行一个json
 from datetime import datetime
 from time import perf_counter
+
 import httpx # Open AI sdk 的底层HTTP库工具
 from openai import OpenAI
+
 from .config import LLMConfig, ChatResult   # 数据骨架从隔壁搬来（包内用相对导入）
 from .params import PRESETS
 from .billing import cost_calc,PRICE_TABLE
 from .err_handler import call_with_retry
 from .window import budget_check
+from .template import TemplateLoader
+
 
 class LLMClient:
-    """ 通用 LLMClient :多模型、自动重试、费用统计、日志
-        client = LLMClient(config=LLMConfig(api_key="sk-xxx")) 调用
-        LLMConfig 的每个字段都有默认值
-    """
+    """ 通用 LLMClient :多模型、自动重试、费用统计、日志"""
+
     def __init__(self, config: LLMConfig| None = None):
         self.config = config or LLMConfig.from_env()  # 没给档案就自己从 .env 造一份
         self.registry = {}  # 模型注册表
@@ -23,6 +25,7 @@ class LLMClient:
         self._engines = {}
         self._openai = self._engine_for(  # 默认引擎也走池——超时装甲在池里只穿一次
             self.config.base_url, self.config.api_key)
+        self.templates = TemplateLoader()
 
     def chat(self, messages, *, model_alias=None, scene="default", preset=None, **overrides):
         """
@@ -92,8 +95,14 @@ class LLMClient:
         )
 
     def chat_stream_stub(self, messages, **kwargs):
-        """流式占位：接口先占坑、名字先定好，阶段03 来长真流式——防止将来接口漂移"""
-        raise NotImplementedError("chat_stream_stub() 阶段03 实装流式")
+        """流式占位"""
+        raise NotImplementedError("chat_stream_stub() ")
+
+    def chat_with_template(self, name, variables, *, scene="template", preset=None, **overrides):
+        """模板调用"""
+        prompt = self.templates.render(name, **variables)
+        return self.chat([{"role": "user", "content": prompt}],
+                         scene=scene, preset=preset, **overrides)
 
     def _engine_for(self, base_url, api_key):
         """引擎池：同一 (端点, 钥匙) 只建一个 OpenAI 底层客户端，复用连接"""

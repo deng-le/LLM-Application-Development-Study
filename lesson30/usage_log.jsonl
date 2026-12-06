@@ -1,3 +1,0 @@
-{"time": "2026-11-26T08:20:49", "model": "deepseek-flash", "scene": "five_elements", "prompt_tokens": 241, "completion_tokens": 420, "total_tokens": 661, "cost": 0.003842, "secs": 2.213}
-{"time": "2026-11-26T08:20:50", "model": "deepseek-flash", "scene": "five_elements", "prompt_tokens": 284, "completion_tokens": 251, "total_tokens": 535, "cost": 0.002576, "secs": 1.349}
-{"time": "2026-11-26T08:20:54", "model": "deepseek-flash", "scene": "five_elements", "prompt_tokens": 359, "completion_tokens": 714, "total_tokens": 1073, "cost": 0.00643, "secs": 3.824}

@@ -21,7 +21,7 @@ v3 接口已于 2026-06-01 上线，文档见内部 wiki「orders-v3」。
 迁移期支持：v3 上线起至 v2 下线前，两版并行运行。
 灰度接入 v3 需联系平台组开通白名单。"""
 
-print("本课素材：API v2 下线公告")
+print("API v2 下线公告")
 print(DOC_TEXT)
 
 def ask(label, prompt):

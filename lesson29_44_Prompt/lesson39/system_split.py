@@ -62,8 +62,8 @@ SYSTEM_GOOD = """你是技术文档翻译助手。
 - 只输出译文，不加解释、开场白与结束语。
 输出语言：由用户当次指定；未指定时先询问方向。"""
 #
-print(f"\n分层版 system 字数体检：{len(SYSTEM_GOOD)} 字（要求 ≤ 150）")
-show([{"role": "system", "content": SYSTEM_GOOD}], "分层版 system 结构")
+# print(f"\n分层版 system 字数体检：{len(SYSTEM_GOOD)} 字（要求 ≤ 150）")
+# show([{"role": "system", "content": SYSTEM_GOOD}], "分层版 system 结构")
 
 USER_GOOD = f"""把下面的功能说明翻译成英文，只翻译前两条。
 术语表：导出=export，站内信=in-app message，低峰期=off-peak hours。
